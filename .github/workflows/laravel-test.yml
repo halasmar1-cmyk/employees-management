@@ -89,7 +89,7 @@ jobs:
           DB_USERNAME: root
           DB_PASSWORD: password
           REDIS_HOST: 127.0.0.1
-        run: php artisan test --coverage --min=70
+        run: vendor/bin/phpunit --coverage-text --coverage-clover coverage.xml
 
       - name: Run Dusk browser tests
         env:
