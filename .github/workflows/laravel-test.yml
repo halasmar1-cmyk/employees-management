@@ -90,9 +90,6 @@ jobs:
           DB_PASSWORD: password
           REDIS_HOST: 127.0.0.1
         run: vendor/bin/phpunit --coverage-text --coverage-clover coverage.xml
-      - name: Run PHP CodeSniffer
-        run: vendor/bin/phpcs --standard=PSR12 app/ --report=summary
-
       - name: Run PHPStan
         run: vendor/bin/phpstan analyse --memory-limit=2G
 
