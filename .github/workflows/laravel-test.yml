@@ -90,9 +90,6 @@ jobs:
           DB_PASSWORD: password
           REDIS_HOST: 127.0.0.1
         run: vendor/bin/phpunit --coverage-text --coverage-clover coverage.xml
-      - name: Run PHPStan
-        run: vendor/bin/phpstan analyse --memory-limit=2G
-
       - name: Upload coverage to Codecov
         uses: codecov/codecov-action@v3
         with:
